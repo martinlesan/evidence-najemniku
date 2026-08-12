@@ -25,8 +25,9 @@ Aplikace umožňuje:
 
 ## Ukázka aplikace
 
-![Hlavní okno aplikace](screenshots/GUI.png)
-![Zobrazení nájmu](screenshots/zobrazeni_najmu.png)
+![Hlavní okno aplikace](screenshots/GUI.jpg)
+
+![Zobrazení nájmu](screenshots/zobrazeni_najmu.jpg)
 
 ## Ukládání dat
 
